@@ -1013,58 +1013,58 @@
   },
   "https://www.hannaandersson.com/baby-girl-sets/85623-2EN.html": {
    "status": "ok",
-   "note": "some sizes out",
-   "checked": "2026-12-14"
+   "note": "Pink Flambe velvet, InStock sizes",
+   "checked": "2026-12-18"
   },
   "https://www.hannaandersson.com/boys-clothing-hoodies-sweatshirts/82234-76X.html": {
    "status": "ok",
-   "note": "Ecru; sizes in stock",
-   "checked": "2026-12-14"
+   "note": "Ecru selected, InStock, select-a-size button",
+   "checked": "2026-12-18"
   },
   "https://www.hannaandersson.com/boys-clothing-pants/80824-BX0.html": {
    "status": "ok",
-   "note": "Medium-Dark Wash; some sizes out",
-   "checked": "2026-12-14"
+   "note": "Medium-Dark Wash, InStock sizes",
+   "checked": "2026-12-18"
   },
   "https://www.hannaandersson.com/girls-accessories-tights-socks/80941-76X.html": {
-   "status": "dead",
-   "note": "not found (redirects to /error)",
-   "checked": "2026-12-14"
+   "status": "ok",
+   "note": "Add to bag; only size 6-7 (120) in stock, other 7 sizes out",
+   "checked": "2026-12-18"
   },
   "https://www.janieandjack.com/item/baby-girl-baby-floral-pointelle-ruffle-romper-200770419.html?lang=en_US": {
    "status": "ok",
-   "note": "Add to cart",
-   "checked": "2026-12-14"
+   "note": "Add to cart, InStock",
+   "checked": "2026-12-18"
   },
   "https://www.janieandjack.com/item/baby-girl-the-velvet-lace-collar-baby-dress-108633001.html": {
    "status": "ok",
-   "note": "InStock; Maroon Berry",
-   "checked": "2026-12-14"
+   "note": "Maroon Berry, add to cart",
+   "checked": "2026-12-18"
   },
   "https://www.janieandjack.com/item/boys-leather-belt-100032790.html?lang=en_US": {
    "status": "ok",
-   "note": "Add to cart",
-   "checked": "2026-12-14"
+   "note": "Carafe, add to cart",
+   "checked": "2026-12-18"
   },
   "https://www.janieandjack.com/item/boys-leather-driving-shoe-104448002.html": {
    "status": "ok",
-   "note": "Add to cart; Chocolate Brown",
-   "checked": "2026-12-14"
+   "note": "Chocolate Brown, add to cart",
+   "checked": "2026-12-18"
   },
   "https://www.janieandjack.com/item/boys-speckled-cable-knit-sweater-vest-108974001.html": {
    "status": "ok",
-   "note": "redirects to boys-cable-knit-sweater-vest, color now 'Gray'",
-   "checked": "2026-12-14"
+   "note": "Add to cart; page now redirects to boys-cable-knit-sweater-vest and is titled Gray - check color",
+   "checked": "2026-12-18"
   },
   "https://www.janieandjack.com/item/boys-tartan-bowtie-108953001.html": {
    "status": "ok",
-   "note": "Add to cart",
-   "checked": "2026-12-14"
+   "note": "Red Pepper Tartan, add to cart",
+   "checked": "2026-12-18"
   },
   "https://www.janieandjack.com/item/boys-the-classic-blazer-100033568.html": {
    "status": "ok",
-   "note": "Add to cart; Maritime Navy",
-   "checked": "2026-12-14"
+   "note": "Maritime Navy, add to cart",
+   "checked": "2026-12-18"
   },
   "https://www.janieandjack.com/item/boys-the-classic-cardigan-100049472.html": {
    "status": "ok",
