@@ -1013,23 +1013,23 @@
   },
   "https://www.hannaandersson.com/baby-girl-sets/85623-2EN.html": {
    "status": "ok",
-   "note": "InStock 11, OOS 3 sizes (Pink Flambe); Select a size / add to bag",
-   "checked": "2026-12-28"
+   "note": "InStock (most sizes), select-a-size buy flow",
+   "checked": "2027-01-01"
   },
   "https://www.hannaandersson.com/boys-clothing-hoodies-sweatshirts/82234-76X.html": {
    "status": "ok",
-   "note": "InStock 31, OOS 1 sizes (Ecru); Select a size / add to bag",
-   "checked": "2026-12-28"
+   "note": "Ecru, InStock (most sizes), select-a-size buy flow",
+   "checked": "2027-01-01"
   },
   "https://www.hannaandersson.com/boys-clothing-pants/80824-BX0.html": {
    "status": "ok",
-   "note": "Medium-Dark Wash: InStock most sizes (OOS 130, 150); Select a size / add to bag",
-   "checked": "2026-12-29"
+   "note": "Medium-Dark Wash, InStock (9 of 16 sizes)",
+   "checked": "2027-01-01"
   },
   "https://www.hannaandersson.com/girls-accessories-tights-socks/80941-76X.html": {
-   "status": "dead",
-   "note": "Not-found page (redirects to /error)",
-   "checked": "2026-12-29"
+   "status": "ok",
+   "note": "Ecru, InStock in a few sizes only (2 of 8)",
+   "checked": "2027-01-01"
   },
   "https://www.janieandjack.com/item/baby-girl-baby-floral-pointelle-ruffle-romper-200770419.html?lang=en_US": {
    "status": "ok",
@@ -1043,8 +1043,8 @@
   },
   "https://www.janieandjack.com/item/boys-leather-belt-100032790.html?lang=en_US": {
    "status": "ok",
-   "note": "Add to cart, InStock (Carafe)",
-   "checked": "2026-12-29"
+   "note": "InStock, Add to cart (after size)",
+   "checked": "2027-01-01"
   },
   "https://www.janieandjack.com/item/boys-leather-driving-shoe-104448002.html": {
    "status": "ok",
@@ -1058,8 +1058,8 @@
   },
   "https://www.janieandjack.com/item/boys-tartan-bowtie-108953001.html": {
    "status": "ok",
-   "note": "Add to cart, InStock (Red Pepper Tartan)",
-   "checked": "2026-12-29"
+   "note": "InStock, Add to cart",
+   "checked": "2027-01-01"
   },
   "https://www.janieandjack.com/item/boys-the-classic-blazer-100033568.html": {
    "status": "ok",
